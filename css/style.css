@@ -1,0 +1,521 @@
+.st0{fill:url(#fondo_00000099644853357224996770000004575494030785651841_);}
+	.st1{fill:#F92B2B;}
+	.st2{fill:#EDE83A;}
+	.st3{fill:#FFFFFF;}
+	.st4{fill:#1C8C10;}
+	.st5{fill:#2DC11E;}
+	.st6{fill:#EDEDED;}
+	.st7{fill:#E2D240;}
+	.st8{fill:#C12727;}
+	.st9{fill:#2758AF;}
+	.st10{fill:#2D6CF7;}
+	.st11{fill:#C1C1C1;}
+	.st12{fill:#FCEE21;}
+	.st13{fill:url(#SVGID_1_);}
+	.st14{fill:#C1272D;}
+	.st15{fill:#050C19;}
+	.st16{fill:#102444;}
+	.st17{clip-path:url(#SVGID_00000011021196875369404070000010029917179163451038_);fill:#2D6CF7;}
+	.st18{clip-path:url(#SVGID_00000011021196875369404070000010029917179163451038_);fill:#050C19;}
+	.st19{clip-path:url(#SVGID_00000011709792184355516380000001334579985999582605_);fill:#2D6CF7;}
+	.st20{clip-path:url(#SVGID_00000011709792184355516380000001334579985999582605_);fill:#050C19;}
+	.st21{clip-path:url(#SVGID_00000172432065122927445520000013928866691264755094_);fill:#2D6CF7;}
+	.st22{clip-path:url(#SVGID_00000172432065122927445520000013928866691264755094_);fill:#050C19;}
+	.st23{clip-path:url(#SVGID_00000169539175718297125120000014072515377481710738_);fill:#2D6CF7;}
+	.st24{clip-path:url(#SVGID_00000169539175718297125120000014072515377481710738_);fill:#050C19;}
+
+
+
+
+
+#lego1{
+	transform-origin: 452px 589px;
+	cursor: pointer;
+}
+
+#lego2{
+	transform-origin: 953px 395px;
+	cursor: pointer;
+}
+
+#cuadro{
+	transform-origin: 593px 220px;
+	cursor: pointer;
+}
+
+#lego3{
+	transform-origin: 575px 375px;
+	cursor: pointer;
+}
+
+
+
+#ano1978{
+  transform-origin: 676px 661px;
+  cursor: pointer;
+}
+
+#caballero{
+	transform-origin: 1046px 322px;
+}
+
+#policia{
+	transform-origin: 341px 340px;
+}
+
+#cascoastro1978{
+  transform-origin: 678px 182px;
+  cursor: pointer;
+}
+
+#cabezaastro1978{
+  transform-origin: 678px 189px;
+  cursor: pointer;
+}
+
+#torsoastro1978{
+  transform-origin: 677px 344px;
+  cursor: pointer;
+}
+#piernasastro1978{
+  transform-origin: 676px 485px;
+  cursor: pointer;
+}
+
+#astro-final{
+	transform-origin: 677px 343px;
+	cursor: pointer;
+}
+
+#astro-final:hover{
+  transform: scale(1.1);
+}
+
+
+
+
+
+#ano1989{
+  transform-origin: 676px 661px;
+  cursor: pointer;
+}
+
+#pirata{
+	transform-origin: 1011px 328px;
+}
+
+#vaquero{
+	transform-origin: 340px 331px;
+}
+
+#piernaspiratamujer1989{
+  transform-origin: 675px 485px;
+  cursor: pointer;
+}
+
+#torsopiratamujer1989{
+  transform-origin: 677px 344px;
+  cursor: pointer;
+}
+
+#cabezapiratamujer1989{
+  transform-origin: 678px 189px;
+  cursor: pointer;
+}
+#panuelo1989{
+  transform-origin: 686px 158px;
+  cursor: pointer;
+}
+
+#pirata-final{
+	transform-origin: 677px 330px;
+	cursor: pointer;
+}
+
+#pirata-final:hover{
+  transform: scale(1.1);
+}
+
+
+
+
+#ano1999{
+  transform-origin: 677px 661px;
+  cursor: pointer;
+}
+
+#yoda{
+	transform-origin: 1020px 313px;
+}
+
+#leia{
+	transform-origin: 340px 333px;
+}
+
+#piernasdv1999{
+  transform-origin: 676px 483px;
+  cursor: pointer;
+}
+
+#torsodv1999{
+  transform-origin: 677px 342px;
+  cursor: pointer;
+}
+
+#capadv1999{
+  transform-origin: 684px 376px;
+  cursor: pointer;
+}
+
+#cabezadv1999{
+  transform-origin: 680px 189px;
+  cursor: pointer;
+}
+
+#cascodv1999{
+  transform-origin: 681px 173px;
+  cursor: pointer;
+}
+
+#dv-final{
+	transform-origin: 684px 329px;
+	cursor: pointer;
+}
+
+#dv-final:hover{
+  transform: scale(1.1);
+}
+
+
+
+
+#ano2025{
+  transform-origin: 676px 661px;
+  cursor: pointer;
+}
+
+#bruja{
+	transform-origin: 1014px 304px;
+}
+
+#potter{
+	transform-origin: 339px 331px;
+}
+
+#piernasbatmanact{
+  transform-origin: 673px 487px;
+  cursor: pointer;
+}
+
+#torsobatmanact{
+  transform-origin: 673px 345px;
+  cursor: pointer;
+}
+
+#capabatmanact{
+  transform-origin: 677px 377px;
+  cursor: pointer;
+}
+
+#cabezabatmanact{
+  transform-origin: 674px 189px;
+  cursor: pointer;
+}
+
+#cascobatmanact{
+  transform-origin: 674px 151px;
+  cursor: pointer;
+}
+
+#batman-final{
+	transform-origin: 677px 309px;
+	cursor: pointer;
+}
+
+#batman-final:hover{
+  transform: scale(1.1);
+}
+
+
+
+#flenegra1-op:hover,
+#flenegra2-op:hover,
+#flenegra3-op:hover,
+#flenegra4-op:hover,
+#flenegra5-op:hover,
+#flenegra6-op:hover,
+#flenegra7-op:hover,
+#flenegra8-op:hover,
+#flenegra9-op:hover,
+#flenegra10-op:hover,
+#flenegra11-op:hover,
+#flenegra12-op:hover,
+#flenegra13-op:hover,
+#flenegra14-op:hover,
+#flenegra15-op:hover,
+#flenegra16-op:hover,
+#flenegra17-op:hover,
+#flenegra18-op:hover,
+#flenegra19-op:hover{
+	opacity: 0;
+	cursor: pointer;
+}
+
+
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  25%  { transform: scale(1.1); }
+  50%  { transform: scale(1); }
+  75%  { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+
+.pulse-loop {
+  animation: pulse 1s linear infinite;
+}
+
+
+@keyframes spin {
+  0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(5deg); }
+  50%  { transform: rotate(0deg); }
+  75%  { transform: rotate(-5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.rotate-loop {
+  animation: spin 1s linear infinite;
+ 
+}
+
+
+@keyframes bounceY {
+  0%   { transform: translate(0, 0); }
+  25%  { transform: translate(0, 10px); }   
+  50%  { transform: translate(0, 0); }      
+  75%  { transform: translate(0, -10px); }  
+  100% { transform: translate(0, 0); }      
+}
+
+.bounce-loop {
+  animation: bounceY 1s linear infinite; 
+}
+
+
+
+
+#cascobatman,
+#cascodv,
+#pelolargonegro,
+#pelocortoazul,
+#melenacortanegra,
+#melenacortarubia,
+#pelolargorojo,
+#pelorepeinado,
+#gorropoli,
+#cascocaballero,
+#cascoastro,
+#peloharry,
+#sombreroindy,
+#gorropirata,
+#panuelopirata,
+#peloleia,
+#pelojoker,
+#cabezabatman,
+#cabezajoker,
+#cabezaindy,
+#cabezabruja,
+#cabezavaquero,
+#cabezamujerparche,
+#cabezapiratahombre,
+#cabezayoda,
+#cabezadv,
+#cabezamujer1,
+#cabezasonrisa1,
+#cabezalando,
+#cabezamujer2,
+#cabezahombre2,
+#cabezahombre3,
+#cabezamujer3,
+#cabezaharry,
+#cabezasonrisa2,
+#cabezadormida,
+#cabezahombre4,
+#cabezaseria,
+#cabezahombre5,
+#torsobatman,
+#torsoamarillo,
+#torsoverde,
+#torsoazulosc,
+#torsoazul,
+#torsoblanco,
+#torsorojo,
+#torsonegro,
+#torsojoker,
+#torsoyoda,
+#torsovaquero,
+#torsopiratamujer,
+#torsodv,
+#torsoleia,
+#torsopiratahombre,
+#torsopoli,
+#torsocaballero,
+#torsoastro,
+#torsoharry,
+#torsobruja,
+#piernasbatman,
+#piernasamarillas,
+#piernasazules,
+#piernasblancas,
+#piernasrojas,
+#piernasnegras,
+#piernasazulesosc,
+#piernasverdes,
+#piernaspirata,
+#falda{
+  display: none;
+}
+
+.activo{
+  display: block !important;  
+}
+
+#flepeloizq:hover{
+	transform-origin: 428px 107px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+#flepeloder:hover{
+  transform-origin: 930px 107px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+
+#flecabezaizq:hover{
+	transform-origin: 428px 203px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+#flecabezader:hover{
+  transform-origin: 930px 203px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+
+#fletorsoizq:hover{
+	transform-origin: 428px 321px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+#fletorsoder:hover{
+  transform-origin: 930px 321px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+
+#flepiernasizq:hover{
+	transform-origin: 428px 481px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+#flepiernasder:hover{
+  transform-origin: 930px 481px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+
+
+#fle1975der:hover{
+	transform-origin: 769px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#fle1978der:hover{
+	transform-origin: 769px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#fle1978izq:hover{
+	transform-origin: 588px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#fle1989der:hover{
+	transform-origin: 769px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#fle1989izq:hover{
+	transform-origin: 588px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#fle1999der:hover{
+	transform-origin: 769px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#fle1999izq:hover{
+	transform-origin: 588px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#actder:hover{
+	transform-origin: 769px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#actizq:hover{
+	transform-origin: 588px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#perizq:hover{
+	transform-origin: 216px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+#perder:hover{
+	transform-origin: 1139px 653px;
+	transform: scale(1.2);
+	cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
